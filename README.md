@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Kukuh Pujo Basuki.
 
-<!--
-**kpb-research/kpb-research** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I come from trading and entrepreneurship, and I'm exploring how AI can turn ordinary human intent into useful, verifiable work.
 
-Here are some ideas to get you started:
+- Building AI-assisted systems for professional work and economic decisions.
+- Interested in agentic workflows, product evaluation, and reliable human–AI collaboration.
+- Defining user outcomes, challenging assumptions, and working with coding agents to build and test practical solutions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Selected work
+- **Outcome OS** — editable professional work that survives corrections and restarts.
+- **Economic decision tools** — purchasing, financing, and trading evidence.
+- **KPB Quant Tear Sheet** — financial evidence and reconciliation.
+
+[Explore my work and evidence →](https://github.com/kpb-research/showcase)

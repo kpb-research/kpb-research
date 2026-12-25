@@ -18,6 +18,10 @@ My contribution is defining the product outcomes, challenging assumptions, steer
 | [Financial reconciliation](https://github.com/kpb-research/showcase/blob/main/cases/quant-tear-sheet.md) | Distinguish confirmed values, discrepancies and unknowns. |
 | [Reviewer Web](https://github.com/kpb-research/showcase/blob/main/cases/reviewer-web.md) | The first downloadable artifact must match its selected case. |
 
+## Runnable source reviews
+
+[**Buyer constraints reviewer**](https://github.com/kpb-research/buyer-constraints-reviewer) · Six original deterministic implementation files, 12 synthetic checks passing on a fresh public clone. Standard-library Python, no external service required.
+
 ## Engineering footprint
 
 - **26.1B reported lifetime Work/Codex profile tokens**; Astra represents 94% of measured model-attributed token usage.

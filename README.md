@@ -4,6 +4,8 @@ I come from trading and entrepreneurship. I design and evaluate AI-assisted syst
 
 My contribution is defining the product outcomes, challenging assumptions, steering implementation and requiring evidence of the result. AI coding agents help implement, test and review the work.
 
+[![Engineering evidence: 26.1B reported tokens, 70 draft PRs, 706 recovered SHAs, 148k snapshot lines and 3,652 measured runs](assets/engineering-footprint.svg)](https://github.com/kpb-research/showcase#engineering-contribution-in-numbers)
+
 ## Selected engineering work
 
 | Portfolio lane | What it investigates |

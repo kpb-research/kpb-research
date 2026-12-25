@@ -4,7 +4,7 @@ I come from trading and entrepreneurship. I design and evaluate AI-assisted syst
 
 My contribution is defining the product outcomes, challenging assumptions, steering implementation and requiring evidence of the result. AI coding agents help implement, test and review the work.
 
-[![Engineering evidence: 26.1B reported tokens, 70 draft PRs, 706 recovered SHAs, 148k snapshot lines and 3,652 measured runs](assets/engineering-footprint.svg)](https://github.com/kpb-research/showcase#engineering-contribution-in-numbers)
+[![Engineering evidence: 26.1B reported tokens, 70+ draft PRs, 706 recovered SHAs, 148k snapshot lines and 3,652 measured runs](assets/engineering-footprint.svg)](https://github.com/kpb-research/showcase#engineering-contribution-in-numbers)
 
 ## Selected engineering work
 
@@ -20,12 +20,12 @@ My contribution is defining the product outcomes, challenging assumptions, steer
 
 ## Runnable source reviews
 
-[**Buyer constraints reviewer**](https://github.com/kpb-research/buyer-constraints-reviewer) · Six original deterministic implementation files, 12 synthetic checks passing on a fresh public clone. Standard-library Python, no external service required.
+[**Buyer constraints reviewer**](https://github.com/kpb-research/buyer-constraints-reviewer) · Six original deterministic implementation files, 12 synthetic checks passing on a fresh public clone. Standard-library Python, no external service required. [Owner intent and engineering lineage (public draft PR)](https://github.com/kpb-research/buyer-constraints-reviewer/pull/1).
 
 ## Engineering footprint
 
 - **26.1B reported lifetime Work/Codex profile tokens**; Astra represents 94% of measured model-attributed token usage.
-- **70 open draft PRs**, including the public release-plan PR; 706 unique recovered commit SHAs in the December 24 audit.
+- **71 open draft PRs**, including the public release-plan PR; 706 unique recovered commit SHAs in the December 24 audit.
 - **207,175 source-line additions and 54,487 test-line additions** in recovered Git history.
 - **148,389 nonblank lines** in selected frozen source, test and documentation snapshots.
 - **3,652 measured Work/Codex runs** over a 29-day covered period.

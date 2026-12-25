@@ -28,7 +28,7 @@ My contribution is defining the product outcomes, challenging assumptions, steer
 
 ## Current milestone
 
-- [Public runnable reviewer editions](https://github.com/kpb-research/showcase/milestone/1)
+- [Public reviewer editions project](https://github.com/users/kpb-research/projects/1) · [Milestone](https://github.com/kpb-research/showcase/milestone/1)
 - [First reproducible implementation task](https://github.com/kpb-research/showcase/issues/1)
 - [Reviewer release plan (draft PR)](https://github.com/kpb-research/showcase/pull/2)
 - [Receipt-driven agent workflow](https://github.com/kpb-research/showcase/blob/main/WORKFLOW.md)
@@ -39,4 +39,4 @@ My contribution is defining the product outcomes, challenging assumptions, steer
 
 [Main profile](https://chatgpt.com/u/kukuh_pujo_basuki) · [Additional profile](https://chatgpt.com/u/kukuhpb) · [Gmail-associated profile](https://chatgpt.com/u/kukuhpujobasuki)
 
-Full profile access may require a signed-in account; access to the third link has not been verified externally.
+All three profile landing pages are reachable publicly; full profile access requires sign-in.

@@ -2,15 +2,16 @@
 
 I design AI-assisted systems that turn a person's decision into verifiable work, even when the underlying facts change. My background in trading and entrepreneurship informs how I evaluate value, risk, financing and the cost of a decision.
 
-I define the product logic, challenge assumptions, steer AI coding agents and set the acceptance tests. The result is a portfolio of **ten runnable reviewer repositories, fourteen merged reviewer PRs and six repositories with passing CI evidence**, backed by a larger history of engineering experiments and corrective work.
+I define the product logic, challenge assumptions, steer AI coding agents and set the acceptance tests. The result is a portfolio of **ten runnable reviewer repositories, fifteen merged reviewer PRs and six repositories with passing CI evidence**, backed by a larger history of engineering experiments and corrective work.
 
 **Start here:**
 - [Outcome OS A](https://github.com/kpb-research/outcome-os-a-reviewer): a delegated correction changes a print run from 148/140 to 133/140, retires the old approval and produces an editable Word handoff after restart.
+- [Applicant cash](https://github.com/kpb-research/applicant-cash-reviewer): upfront funds and recurring payments can disagree; explicit missing/zero and stale-response handling, independent browser checks and CI verified.
 - [SME cash timing](https://github.com/kpb-research/sme-cash-timing-reviewer): a receipt date correction exposes a Rp1.6m gap despite unchanged closing cash.
 - [Reviewer front door](https://github.com/kpb-research/reviewer-front-door): get the first approved editable Word or JSON in two actions instead of three; scoped browser verification.
 - [Trading process](https://github.com/kpb-research/trading-process-reviewer): judge risk before payoff, then replay the decision.
 
-The [integrated portfolio reviewer](https://github.com/kpb-research/portfolio-reviewer) preserves seven earlier pinned exercises and their verified replay evidence. The [buying reviewer](https://github.com/kpb-research/buyer-constraints-reviewer/pull/4) now holds conflicting or withdrawn instructions and accepts valid scoped edits; 31 tests and browser CI passed. The [applicant cash](https://github.com/kpb-research/applicant-cash-reviewer) sample remains inspectable during targeted refinement.
+The [integrated portfolio reviewer](https://github.com/kpb-research/portfolio-reviewer) preserves seven earlier pinned exercises and their verified replay evidence. The [buying reviewer](https://github.com/kpb-research/buyer-constraints-reviewer/pull/4) now holds conflicting or withdrawn instructions and accepts valid scoped edits; 31 tests and browser CI passed.
 
 [Explore the full public showcase](https://github.com/kpb-research/showcase).
 
@@ -32,7 +33,7 @@ The [integrated portfolio reviewer](https://github.com/kpb-research/portfolio-re
 
 [**Buyer constraints reviewer**](https://github.com/kpb-research/buyer-constraints-reviewer) · Nine original implementation files, a runnable browser adapter, 31 synthetic tests, a fresh independent pair, and desktop/mobile Chromium checks. [Origin and engineering lineage](https://github.com/kpb-research/buyer-constraints-reviewer/blob/main/PROVENANCE.md).
 
-[**Applicant cash reviewer**](https://github.com/kpb-research/applicant-cash-reviewer) · Selected original applicant-side calculation and source-applicability functions, a new runnable synthetic fee-correction exercise, 12 tests and desktop/mobile Chromium checks. [Origin and engineering lineage](https://github.com/kpb-research/applicant-cash-reviewer/blob/main/PROVENANCE.md).
+[**Applicant cash reviewer**](https://github.com/kpb-research/applicant-cash-reviewer) · Selected original applicant-side calculation and source-applicability functions, a runnable synthetic fee-and-monthly-obligations exercise. [PR #2](https://github.com/kpb-research/applicant-cash-reviewer/pull/2) separates the two decisions, rejects obsolete responses and invalid input, and passed 18 tests, 11 fresh independent browser checks and sandboxed CI. [Origin and engineering lineage](https://github.com/kpb-research/applicant-cash-reviewer/blob/main/PROVENANCE.md).
 
 [**SME cash timing reviewer**](https://github.com/kpb-research/sme-cash-timing-reviewer) · Original dated cash and exact schedule calculation ranges, a new synthetic order exercise, 12 tests and desktop/mobile Chromium checks. [Origin and engineering lineage](https://github.com/kpb-research/sme-cash-timing-reviewer/blob/main/PROVENANCE.md).
 
@@ -55,7 +56,7 @@ The four PoC editions and continuation helper run locally with standard-library 
 [![Engineering evidence: 26.1B combined displayed profile tokens, 70+ draft PRs, 706 recovered SHAs, 148k snapshot lines and 3,652 measured runs](assets/engineering-footprint.svg)](https://github.com/kpb-research/showcase#engineering-contribution-in-numbers)
 
 - **26.1B combined displayed profile tokens** (overlapping snapshots); a separate conservative reconciliation estimates **21B Work/Codex tokens**. Astra represents 94% of the measured model-attributed sample.
-- **70 open draft PRs** in the earlier December 26 evening inventory (71 drafts in the preceding snapshot); fourteen public reviewer PRs have now merged. 706 unique recovered commit SHAs in the December 24 audit.
+- **70 open draft PRs** in the earlier December 26 evening inventory (71 drafts in the preceding snapshot); fifteen public reviewer PRs have now merged. 706 unique recovered commit SHAs in the December 24 audit.
 - **207,175 source-line additions and 54,487 test-line additions** in recovered Git history.
 - **148,389 nonblank lines** in selected frozen source, test and documentation snapshots.
 - **3,652 measured Work/Codex runs** over a 29-day covered period.

@@ -2,10 +2,11 @@
 
 I design AI-assisted systems that turn a person's decision into verifiable work, even when the underlying facts change. My background in trading and entrepreneurship informs how I evaluate value, risk, financing and the cost of a decision.
 
-I define the product logic, challenge assumptions, steer AI coding agents and set the acceptance tests. The result is a portfolio of **nine runnable reviewer repositories, twelve merged reviewer PRs and six passing main CI workflows**, backed by a larger history of engineering experiments and corrective work.
+I define the product logic, challenge assumptions, steer AI coding agents and set the acceptance tests. The result is a portfolio of **ten runnable reviewer repositories, thirteen merged reviewer PRs and six passing main CI workflows**, backed by a larger history of engineering experiments and corrective work.
 
 **Start here:**
 - [Integrated portfolio reviewer](https://github.com/kpb-research/portfolio-reviewer): seven editable public exercises in one pinned local harness, with actual exported files and fresh-process reopen. Independent audit: 8 source trees, 35 harness tests, 81 upstream tests and 43 reopens.
+- [Reviewer front door](https://github.com/kpb-research/reviewer-front-door): correct a fictional statement and get the first approved editable Word or JSON in two actions instead of three; scoped browser verification.
 - [Outcome OS A](https://github.com/kpb-research/outcome-os-a-reviewer): a delegated correction changes a print run from 148/140 to 133/140, retires the old approval and produces an editable Word handoff after restart.
 - [Buying decisions](https://github.com/kpb-research/buyer-constraints-reviewer): one offer's minimum RAM changes from 8 to 20 GB while the other stays fixed. Original guards hold contradictory proposals.
 - [SME cash timing](https://github.com/kpb-research/sme-cash-timing-reviewer): a receipt date correction exposes a Rp1.6m gap despite unchanged closing cash.
@@ -38,6 +39,8 @@ I define the product logic, challenge assumptions, steer AI coding agents and se
 
 [**Decision Studio**](https://github.com/kpb-research/decision-studio-reviewer) · Earlier source-derived browser sample with editable expected-value assumptions, paired HTML/JSON revisions, seven Node tests and desktop/mobile checks.
 
+[**Reviewer front door**](https://github.com/kpb-research/reviewer-front-door) · A later four-file public Web A edition demonstrating first-file revision integrity, explicit approval, editable Word and matching JSON. Fresh Chrome touch-emulation walkthrough verified the corrected and revised outputs.
+
 [**Continuation receipt reviewer**](https://github.com/kpb-research/continuation-receipt-reviewer) · Original offline handoff proposal validator, eight tests including a new fresh-process CLI check, and a source-derived Field Lab exhibit with fictional examples.
 
 [**Ledger reconciliation reviewer**](https://github.com/kpb-research/ledger-reconciliation-reviewer) · Edit a fictional transaction and distinguish trading P&L, external cash and unknown or unexplained balance residual. 22 independent tests, three exact original verifier blobs and deterministic rebuild.
@@ -51,7 +54,7 @@ The four PoC editions and continuation helper run locally with standard-library 
 [![Engineering evidence: 26.1B combined displayed profile tokens, 70+ draft PRs, 706 recovered SHAs, 148k snapshot lines and 3,652 measured runs](assets/engineering-footprint.svg)](https://github.com/kpb-research/showcase#engineering-contribution-in-numbers)
 
 - **26.1B combined displayed profile tokens** (overlapping snapshots); a separate conservative reconciliation estimates **21B Work/Codex tokens**. Astra represents 94% of the measured model-attributed sample.
-- **70 open draft PRs** in the earlier December 26 evening inventory (71 drafts in the preceding snapshot); twelve public reviewer PRs have now merged. 706 unique recovered commit SHAs in the December 24 audit.
+- **70 open draft PRs** in the earlier December 26 evening inventory (71 drafts in the preceding snapshot); thirteen public reviewer PRs have now merged. 706 unique recovered commit SHAs in the December 24 audit.
 - **207,175 source-line additions and 54,487 test-line additions** in recovered Git history.
 - **148,389 nonblank lines** in selected frozen source, test and documentation snapshots.
 - **3,652 measured Work/Codex runs** over a 29-day covered period.

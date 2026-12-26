@@ -28,12 +28,16 @@ My contribution is defining the product outcomes, challenging assumptions, steer
 
 [**Trading process reviewer**](https://github.com/kpb-research/trading-process-reviewer) · Original manual evaluator functions, a staged synthetic decision and payoff exercise, 14 focused tests and deterministic replay. [Source manifest](https://github.com/kpb-research/trading-process-reviewer/blob/main/SOURCE.md).
 
-All four editions run locally with standard-library Python. These are bounded components, not the complete private products or native ChatGPT deployments.
+[**Decision Studio**](https://github.com/kpb-research/decision-studio-reviewer) · Earlier source-derived browser sample with editable expected-value assumptions, paired HTML/JSON revisions, seven Node tests and desktop/mobile checks.
+
+[**Continuation receipt reviewer**](https://github.com/kpb-research/continuation-receipt-reviewer) · Original offline handoff proposal validator, eight tests including a new fresh-process CLI check, and a source-derived Field Lab exhibit with fictional examples.
+
+The four PoC editions and continuation helper run locally with standard-library Python; the Decision Studio uses browser JavaScript and a local static server. These are bounded components, not the complete private products or native ChatGPT deployments.
 
 ## Engineering footprint
 
 - **26.1B reported lifetime Work/Codex profile tokens**; Astra represents 94% of measured model-attributed token usage.
-- **71 open draft PRs** in an earlier December 26 inventory; six public reviewer PRs have subsequently been merged. 706 unique recovered commit SHAs in the December 24 audit.
+- **71 open draft PRs** in an earlier December 26 inventory; eight public reviewer PRs have subsequently been merged. 706 unique recovered commit SHAs in the December 24 audit.
 - **207,175 source-line additions and 54,487 test-line additions** in recovered Git history.
 - **148,389 nonblank lines** in selected frozen source, test and documentation snapshots.
 - **3,652 measured Work/Codex runs** over a 29-day covered period.

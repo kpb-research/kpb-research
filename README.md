@@ -2,9 +2,10 @@
 
 I design AI-assisted systems that turn a person's decision into verifiable work, even when the underlying facts change. My background in trading and entrepreneurship informs how I evaluate value, risk, financing and the cost of a decision.
 
-I define the product logic, challenge assumptions, steer AI coding agents and set the acceptance tests. The result is a portfolio of **seven runnable source reviews, ten merged reviewer PRs and six passing main CI workflows**, backed by a larger history of engineering experiments and corrective work.
+I define the product logic, challenge assumptions, steer AI coding agents and set the acceptance tests. The result is a portfolio of **nine runnable reviewer repositories, twelve merged reviewer PRs and six passing main CI workflows**, backed by a larger history of engineering experiments and corrective work.
 
 **Start here:**
+- [Integrated portfolio reviewer](https://github.com/kpb-research/portfolio-reviewer): seven editable public exercises in one pinned local harness, with actual exported files and fresh-process reopen. Independent audit: 8 source trees, 35 harness tests, 81 upstream tests and 43 reopens.
 - [Outcome OS A](https://github.com/kpb-research/outcome-os-a-reviewer): a delegated correction changes a print run from 148/140 to 133/140, retires the old approval and produces an editable Word handoff after restart.
 - [Buying decisions](https://github.com/kpb-research/buyer-constraints-reviewer): one offer's minimum RAM changes from 8 to 20 GB while the other stays fixed. Original guards hold contradictory proposals.
 - [SME cash timing](https://github.com/kpb-research/sme-cash-timing-reviewer): a receipt date correction exposes a Rp1.6m gap despite unchanged closing cash.
@@ -39,6 +40,10 @@ I define the product logic, challenge assumptions, steer AI coding agents and se
 
 [**Continuation receipt reviewer**](https://github.com/kpb-research/continuation-receipt-reviewer) · Original offline handoff proposal validator, eight tests including a new fresh-process CLI check, and a source-derived Field Lab exhibit with fictional examples.
 
+[**Ledger reconciliation reviewer**](https://github.com/kpb-research/ledger-reconciliation-reviewer) · Edit a fictional transaction and distinguish trading P&L, external cash and unknown or unexplained balance residual. 22 independent tests, three exact original verifier blobs and deterministic rebuild.
+
+[**Integrated portfolio reviewer**](https://github.com/kpb-research/portfolio-reviewer) · A unified local browser and CLI harness for seven pinned earlier public editions, with portable evidence, fresh-process replay and strict source verification. Newer standalone releases are separately linked.
+
 The four PoC editions and continuation helper run locally with standard-library Python; the Decision Studio uses browser JavaScript and a local static server; Outcome OS uses Node.js 24 with an optional browser interface. Each edition focuses on an inspectable part of the original system; complete applications and native integration are separate engineering and review tracks.
 
 ## Engineering footprint
@@ -46,7 +51,7 @@ The four PoC editions and continuation helper run locally with standard-library 
 [![Engineering evidence: 26.1B combined displayed profile tokens, 70+ draft PRs, 706 recovered SHAs, 148k snapshot lines and 3,652 measured runs](assets/engineering-footprint.svg)](https://github.com/kpb-research/showcase#engineering-contribution-in-numbers)
 
 - **26.1B combined displayed profile tokens** (overlapping snapshots); a separate conservative reconciliation estimates **21B Work/Codex tokens**. Astra represents 94% of the measured model-attributed sample.
-- **70 open draft PRs** in the earlier December 26 evening inventory (71 drafts in the preceding snapshot); ten public reviewer PRs have now merged. 706 unique recovered commit SHAs in the December 24 audit.
+- **70 open draft PRs** in the earlier December 26 evening inventory (71 drafts in the preceding snapshot); twelve public reviewer PRs have now merged. 706 unique recovered commit SHAs in the December 24 audit.
 - **207,175 source-line additions and 54,487 test-line additions** in recovered Git history.
 - **148,389 nonblank lines** in selected frozen source, test and documentation snapshots.
 - **3,652 measured Work/Codex runs** over a 29-day covered period.

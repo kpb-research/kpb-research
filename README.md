@@ -5,11 +5,12 @@ I design AI-assisted systems that turn a person's decision into verifiable work,
 I define the product logic, challenge assumptions, steer AI coding agents and set the acceptance tests. The result is a portfolio of **ten runnable reviewer repositories, thirteen merged reviewer PRs and six passing main CI workflows**, backed by a larger history of engineering experiments and corrective work.
 
 **Start here:**
-- [Integrated portfolio reviewer](https://github.com/kpb-research/portfolio-reviewer): seven editable public exercises in one pinned local harness, with actual exported files and fresh-process reopen. Independent audit: 8 source trees, 35 harness tests, 81 upstream tests and 43 reopens.
-- [Reviewer front door](https://github.com/kpb-research/reviewer-front-door): correct a fictional statement and get the first approved editable Word or JSON in two actions instead of three; scoped browser verification.
 - [Outcome OS A](https://github.com/kpb-research/outcome-os-a-reviewer): a delegated correction changes a print run from 148/140 to 133/140, retires the old approval and produces an editable Word handoff after restart.
-- [Buying decisions](https://github.com/kpb-research/buyer-constraints-reviewer): one offer's minimum RAM changes from 8 to 20 GB while the other stays fixed. Original guards hold contradictory proposals.
 - [SME cash timing](https://github.com/kpb-research/sme-cash-timing-reviewer): a receipt date correction exposes a Rp1.6m gap despite unchanged closing cash.
+- [Reviewer front door](https://github.com/kpb-research/reviewer-front-door): get the first approved editable Word or JSON in two actions instead of three; scoped browser verification.
+- [Trading process](https://github.com/kpb-research/trading-process-reviewer): judge risk before payoff, then replay the decision.
+
+The [integrated portfolio reviewer](https://github.com/kpb-research/portfolio-reviewer) preserves seven earlier pinned exercises and their verified replay evidence. The standalone [buying](https://github.com/kpb-research/buyer-constraints-reviewer) and [applicant cash](https://github.com/kpb-research/applicant-cash-reviewer) samples remain inspectable during targeted input-integrity refinement.
 
 [Explore the full public showcase](https://github.com/kpb-research/showcase).
 

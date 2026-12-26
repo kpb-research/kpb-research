@@ -20,6 +20,8 @@ My contribution is defining the product outcomes, challenging assumptions, steer
 
 ## Runnable source reviews
 
+[**Outcome OS A reviewer**](https://github.com/kpb-research/outcome-os-a-reviewer) · Selected original capacity, authority, revision and Word code with marked adapters. Independent CLI replay demonstrates invalid count holds, scoped correction, stale approval and first editable Word after restart. Browser of this adaptation unverified; CI not configured.
+
 [**Buyer constraints reviewer**](https://github.com/kpb-research/buyer-constraints-reviewer) · Nine original implementation files, a runnable browser adapter, 28 synthetic tests and desktop/mobile Chromium checks. [Origin and engineering lineage](https://github.com/kpb-research/buyer-constraints-reviewer/blob/main/PROVENANCE.md).
 
 [**Applicant cash reviewer**](https://github.com/kpb-research/applicant-cash-reviewer) · Selected original applicant-side calculation and source-applicability functions, a new runnable synthetic fee-correction exercise, 12 tests and desktop/mobile Chromium checks. [Origin and engineering lineage](https://github.com/kpb-research/applicant-cash-reviewer/blob/main/PROVENANCE.md).
@@ -32,12 +34,12 @@ My contribution is defining the product outcomes, challenging assumptions, steer
 
 [**Continuation receipt reviewer**](https://github.com/kpb-research/continuation-receipt-reviewer) · Original offline handoff proposal validator, eight tests including a new fresh-process CLI check, and a source-derived Field Lab exhibit with fictional examples.
 
-The four PoC editions and continuation helper run locally with standard-library Python; the Decision Studio uses browser JavaScript and a local static server. These are bounded components, not the complete private products or native ChatGPT deployments.
+The four PoC editions and continuation helper run locally with standard-library Python; the Decision Studio uses browser JavaScript and a local static server; Outcome OS uses Node.js 24 with an optional browser interface. These are bounded components, not the complete private products or native ChatGPT deployments.
 
 ## Engineering footprint
 
 - **26.1B reported lifetime Work/Codex profile tokens**; Astra represents 94% of measured model-attributed token usage.
-- **71 open draft PRs** in an earlier December 26 inventory; eight public reviewer PRs have subsequently been merged. 706 unique recovered commit SHAs in the December 24 audit.
+- **71 open draft PRs** in an earlier December 26 inventory; nine public reviewer PRs have subsequently been merged. 706 unique recovered commit SHAs in the December 24 audit.
 - **207,175 source-line additions and 54,487 test-line additions** in recovered Git history.
 - **148,389 nonblank lines** in selected frozen source, test and documentation snapshots.
 - **3,652 measured Work/Codex runs** over a 29-day covered period.

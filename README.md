@@ -24,12 +24,14 @@ My contribution is defining the product outcomes, challenging assumptions, steer
 
 [**Applicant cash reviewer**](https://github.com/kpb-research/applicant-cash-reviewer) · Selected original applicant-side calculation and source-applicability functions, a new runnable synthetic fee-correction exercise, 12 tests and desktop/mobile Chromium checks. [Origin and engineering lineage](https://github.com/kpb-research/applicant-cash-reviewer/blob/main/PROVENANCE.md).
 
-Both editions run locally with standard-library Python. These are bounded components, not the complete private products or native ChatGPT deployments.
+[**SME cash timing reviewer**](https://github.com/kpb-research/sme-cash-timing-reviewer) · Original dated cash and exact schedule calculation ranges, a new synthetic order exercise, 12 tests and desktop/mobile Chromium checks. [Origin and engineering lineage](https://github.com/kpb-research/sme-cash-timing-reviewer/blob/main/PROVENANCE.md).
+
+All three editions run locally with standard-library Python. These are bounded components, not the complete private products or native ChatGPT deployments.
 
 ## Engineering footprint
 
 - **26.1B reported lifetime Work/Codex profile tokens**; Astra represents 94% of measured model-attributed token usage.
-- **71 open draft PRs** in an earlier December 26 inventory; four public reviewer PRs have subsequently been merged. 706 unique recovered commit SHAs in the December 24 audit.
+- **71 open draft PRs** in an earlier December 26 inventory; five public reviewer PRs have subsequently been merged. 706 unique recovered commit SHAs in the December 24 audit.
 - **207,175 source-line additions and 54,487 test-line additions** in recovered Git history.
 - **148,389 nonblank lines** in selected frozen source, test and documentation snapshots.
 - **3,652 measured Work/Codex runs** over a 29-day covered period.

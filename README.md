@@ -4,9 +4,12 @@ I design AI-assisted systems that turn a person's decision into verifiable work,
 
 I define the product logic, challenge assumptions, steer AI coding agents and set the acceptance tests. The result is a portfolio of **seven runnable source reviews, nine merged reviewer PRs and six passing main CI workflows**, backed by a larger history of engineering experiments and corrective work.
 
-**Start here:** [Outcome OS A](https://github.com/kpb-research/outcome-os-a-reviewer), [Buying decisions](https://github.com/kpb-research/buyer-constraints-reviewer), and the [portfolio showcase](https://github.com/kpb-research/showcase).
+**Start here:**
+- [Outcome OS A](https://github.com/kpb-research/outcome-os-a-reviewer): a delegated correction changes a print run from 148/140 to 133/140, retires the old approval and produces an editable Word handoff after restart.
+- [Buying decisions](https://github.com/kpb-research/buyer-constraints-reviewer): one offer's minimum RAM changes from 8 to 20 GB while the other stays fixed. Original guards hold contradictory proposals.
+- [SME cash timing](https://github.com/kpb-research/sme-cash-timing-reviewer): a receipt date correction exposes a Rp1.6m gap despite unchanged closing cash.
 
-[![Engineering evidence: 26.1B reported tokens, 70+ draft PRs, 706 recovered SHAs, 148k snapshot lines and 3,652 measured runs](assets/engineering-footprint.svg)](https://github.com/kpb-research/showcase#engineering-contribution-in-numbers)
+[Explore the full public showcase](https://github.com/kpb-research/showcase).
 
 ## Selected engineering work
 
@@ -40,13 +43,15 @@ The four PoC editions and continuation helper run locally with standard-library 
 
 ## Engineering footprint
 
-- **26.1B reported lifetime Work/Codex profile tokens**; Astra represents 94% of measured model-attributed token usage.
+[![Engineering evidence: 26.1B combined displayed profile tokens, 70+ draft PRs, 706 recovered SHAs, 148k snapshot lines and 3,652 measured runs](assets/engineering-footprint.svg)](https://github.com/kpb-research/showcase#engineering-contribution-in-numbers)
+
+- **26.1B combined displayed profile tokens** (overlapping snapshots); a separate conservative reconciliation estimates **21B Work/Codex tokens**. Astra represents 94% of the measured model-attributed sample.
 - **70 open draft PRs and nine merged public reviewer PRs** in the December 26 evening inventory (71 drafts in the earlier snapshot). 706 unique recovered commit SHAs in the December 24 audit.
 - **207,175 source-line additions and 54,487 test-line additions** in recovered Git history.
 - **148,389 nonblank lines** in selected frozen source, test and documentation snapshots.
 - **3,652 measured Work/Codex runs** over a 29-day covered period.
 
-[Detailed measurement scope and limitations](https://github.com/kpb-research/showcase#engineering-contribution-in-numbers). The token total combines displayed profile snapshots without deduplication; Git history and LOC measure recovered AI-assisted engineering activity and selected snapshots.
+[Detailed measurement scope and limitations](https://github.com/kpb-research/showcase#engineering-contribution-in-numbers). The 26.1B displayed total is not deduplicated; Git history and LOC measure recovered AI-assisted engineering activity and selected snapshots.
 
 ## Current milestone
 

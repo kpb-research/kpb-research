@@ -53,9 +53,8 @@ The four PoC editions and continuation helper run locally with standard-library 
 
 ## Engineering footprint
 
-[![Engineering evidence: 10 exact green reviewer main branches, 23 merged reviewer PRs, 7.80B cached input tokens, 97.26% weighted cache, 148k snapshot lines and 3,652 measured runs](assets/engineering-footprint.svg)](https://github.com/kpb-research/showcase#engineering-contribution-in-numbers)
+[![Engineering evidence: 10 exact green reviewer main branches, 23 merged reviewer PRs, 26.1B displayed profile tokens, 94% Astra in the measured model sample, 148k snapshot lines and 3,652 measured runs](assets/engineering-footprint.svg)](https://github.com/kpb-research/showcase#engineering-contribution-in-numbers)
 
-- **7.80B cached input tokens, 97.26% weighted input cache** in a conservative, non-overlapping audit: nine Business-seat analytics through 21 Dec UTC, local Codex logs after that cutoff, and separately identified Personal Plus root requests before it. This measures repeated processed input, not unique tokens, compute or quality.
 - **26.1B combined displayed profile tokens** (overlapping snapshots); a separate conservative reconciliation estimates **21B Work/Codex tokens**. Astra represents 94% of the measured model-attributed sample.
 - **70 open draft PRs** in the earlier December 26 evening inventory (71 drafts in the preceding snapshot); 23 public reviewer PRs have now merged. 706 unique recovered commit SHAs in the December 24 audit.
 - **207,175 source-line additions and 54,487 test-line additions** in recovered Git history.

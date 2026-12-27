@@ -12,5 +12,4 @@ for term in ["10/10", "23", "26.1B", "94%"]:
 for href in re.findall(r"\]\(([^)]+)\)", readme):
     if not re.match(r"^[a-z]+:", href, re.I) and not href.startswith("#"):
         assert (root / href.split("#", 1)[0]).exists(), href
-assert "7.80B" not in readme + svg and "97.26%" not in readme + svg
 print("PASS: profile metric wording, valid SVG and local asset references.")

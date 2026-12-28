@@ -55,7 +55,7 @@ The four PoC editions and continuation helper run locally with standard-library 
 
 [![Engineering evidence: 10 exact green reviewer main branches, 24 merged reviewer PRs, ~28.5B estimated displayed profile tokens, 94% Astra in the measured model sample, 148k snapshot lines and 3,652 measured runs](assets/engineering-footprint.svg)](https://github.com/kpb-research/showcase#engineering-contribution-in-numbers)
 
-- **28.5B combined displayed profile tokens (estimated)**, a mixed-date roll-forward of overlapping snapshots. The two profiles rechecked on 28 December display **16.2B** lifetime tokens and **4,313** skill uses combined. Historical 14-profile roll-forward: **9,155 displayed skill uses** and **673 summed per-profile skills explored**, not unique skills across profiles. The earlier conservative **21B Work/Codex** reconciliation and 94% Astra share of the measured model sample remain historical observations.
+- **28.5B combined displayed profile tokens (estimated)**, latest available counters for 14 distinct profiles, counted once per profile. The two profiles rechecked on 28 December display **16.2B** lifetime tokens and **4,313** skill uses combined. Historical 14-profile roll-forward: **10,124 displayed skill uses** and **713 summed per-profile skills explored**, not unique skills across profiles. The earlier conservative **21B Work/Codex** reconciliation and 94% Astra share of the measured model sample remain historical observations.
 - **70 open draft PRs** in the earlier December 26 evening inventory (71 drafts in the preceding snapshot); 24 public reviewer PRs have now merged. 706 unique recovered commit SHAs in the December 24 audit.
 - **207,175 source-line additions and 54,487 test-line additions** in recovered Git history.
 - **148,389 nonblank lines** in selected frozen source, test and documentation snapshots.
@@ -63,7 +63,7 @@ The four PoC editions and continuation helper run locally with standard-library 
 
 For new public reviewer updates, the merge gate requires hosted CI PASS on the exact PR head, merge readback and confirmed main CI. [Current ten-repository evidence](https://github.com/kpb-research/showcase/blob/main/RELEASE-EVIDENCE.md).
 
-[Detailed measurement scope and limitations](https://github.com/kpb-research/showcase#engineering-contribution-in-numbers). The estimated 28.5B displayed total and skill counters are not deduplicated; Git history and LOC measure recovered AI-assisted engineering activity and selected snapshots.
+[Detailed measurement scope and limitations](https://github.com/kpb-research/showcase#engineering-contribution-in-numbers). The 28.5B total uses one snapshot per profile; historical cross-profile activity or skill overlap has not been deduplicated at token/skill identity level; Git history and LOC measure recovered AI-assisted engineering activity and selected snapshots.
 
 ## Current milestone
 

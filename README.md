@@ -2,7 +2,9 @@
 
 I design AI-assisted systems that turn a person's decision into verifiable work, even when the underlying facts change. My background in trading and entrepreneurship informs how I evaluate value, risk, financing and the cost of a decision.
 
-I define the product logic, challenge assumptions, steer AI coding agents and set the acceptance tests. The result is a portfolio of **ten runnable reviewer repositories, 24 merged reviewer PRs and all ten public reviewer repositories with passing hosted CI on exact main revisions**, backed by a larger history of engineering experiments and corrective work.
+I define the product logic, challenge assumptions, steer AI coding agents and set the acceptance tests. The result is a portfolio of **ten runnable reviewer repositories, 30 merged reviewer PRs and all ten public reviewer repositories with passing hosted CI on exact main revisions**, backed by a larger history of engineering experiments and corrective work.
+
+**[Current portfolio · 30 December 2026](https://kpb-evidence.kukuh-pujo-basuki.chatgpt.site/current-portfolio-20261230.html)** — begin with the actual editable Word from a fictional Outcome OS pilot. The updated reviewer edition contains 17 scoped outcomes, 22 live model generations and separately verified offline apps. The local results do not establish native multiplayer or human acceptance. Six final engineering PRs and all ten exact public main workflows passed. [See the complete release and its limitations.](https://github.com/kpb-research/showcase#30-december-2026--final-reviewer-edition)
 
 **Start here:**
 - [Outcome OS A](https://github.com/kpb-research/outcome-os-a-reviewer): a delegated correction changes a print run from 148/140 to 133/140, retires the old approval and produces an editable Word handoff after restart.
@@ -53,10 +55,10 @@ The four PoC editions and continuation helper run locally with standard-library 
 
 ## Engineering footprint
 
-[![Engineering evidence: 10 exact green reviewer main branches, 24 merged reviewer PRs, ~28.5B estimated displayed profile tokens, 94% Astra in the measured model sample, 148k snapshot lines and 3,652 measured runs](assets/engineering-footprint.svg)](https://github.com/kpb-research/showcase#engineering-contribution-in-numbers)
+[![Engineering evidence: 10 exact green reviewer main branches, 30 merged reviewer PRs, ~28.5B estimated displayed profile tokens, 94% Astra in the measured model sample, 148k snapshot lines and 3,652 measured runs](assets/engineering-footprint.svg)](https://github.com/kpb-research/showcase#engineering-contribution-in-numbers)
 
 - **28.5B combined displayed profile tokens (estimated)**, latest available counters for 14 distinct profiles, counted once per profile. The two profiles rechecked on 28 December display **16.2B** lifetime tokens and **4,313** skill uses combined. Historical 14-profile roll-forward: **10,124 displayed skill uses** and **713 summed per-profile skills explored**, not unique skills across profiles. The earlier conservative **21B Work/Codex** reconciliation and 94% Astra share of the measured model sample remain historical observations.
-- **70 open draft PRs** in the earlier December 26 evening inventory (71 drafts in the preceding snapshot); 24 public reviewer PRs have now merged. 706 unique recovered commit SHAs in the December 24 audit.
+- **70 open draft PRs** in the earlier December 26 evening inventory (71 drafts in the preceding snapshot); 30 public reviewer PRs have now merged. 706 unique recovered commit SHAs in the December 24 audit.
 - **207,175 source-line additions and 54,487 test-line additions** in recovered Git history.
 - **148,389 nonblank lines** in selected frozen source, test and documentation snapshots.
 - **3,652 measured Work/Codex runs** over a 29-day covered period.
